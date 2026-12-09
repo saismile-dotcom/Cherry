@@ -1,0 +1,2 @@
+{"name":"upsc-server","private":true,"scripts":{"start":"node index.js","make-admin":"node scripts/makeAdmin.js"},
+"dependencies":{"cors":"^2.8.5","dotenv":"^16.4.5","express":"^5.0.1","express-rate-limit":"^7.4.1","firebase-admin":"^13.0.0","helmet":"^8.0.0","mongoose":"^8.8.0","multer":"^1.4.5-lts.1","xlsx":"^0.18.5"}}
